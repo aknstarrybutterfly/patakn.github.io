@@ -3,22 +3,23 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Chrome便利帳</title>
 
 <style>
 
 body{
-font-family: Arial;
-background:#f5f5f5;
 margin:0;
+font-family:sans-serif;
+background:#f3f3f3;
 }
 
 header{
-background:#4285F4;
+background:#4285f4;
 color:white;
-padding:20px;
+padding:18px;
+font-size:22px;
 text-align:center;
-font-size:24px;
 }
 
 .container{
@@ -27,26 +28,38 @@ margin:auto;
 padding:20px;
 }
 
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:15px;
+}
+
 .card{
 background:white;
 border-radius:10px;
 padding:15px;
-margin-bottom:15px;
-box-shadow:0 2px 5px rgba(0,0,0,0.1);
+box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+
+.card img{
+width:48px;
+height:48px;
 }
 
 .card h3{
-margin-top:0;
+margin:10px 0 5px;
+font-size:18px;
 }
 
 .button{
 display:inline-block;
-background:#4285F4;
+margin-top:10px;
+padding:8px 12px;
+background:#4285f4;
 color:white;
-padding:8px 14px;
-border-radius:6px;
 text-decoration:none;
-margin-top:8px;
+border-radius:6px;
+font-size:14px;
 }
 
 </style>
@@ -60,28 +73,40 @@ Chrome便利帳
 
 <div class="container">
 
+<div class="grid">
+
+<!-- 拡張ここから -->
+
 <div class="card">
+<img src="https://www.google.com/chrome/static/images/chrome-logo.svg">
 <h3>ChatGPT Sidebar</h3>
-<p>ChatGPTをサイドバーで使える便利拡張</p>
+<p>ChatGPTをサイドバーで使える拡張</p>
 <a class="button" href="#">Chromeストア</a>
 </div>
 
 <div class="card">
+<img src="https://www.google.com/chrome/static/images/chrome-logo.svg">
 <h3>Enhancer for YouTube</h3>
-<p>YouTubeをカスタマイズできる人気拡張</p>
+<p>YouTubeをカスタマイズできる拡張</p>
 <a class="button" href="#">Chromeストア</a>
 </div>
 
 <div class="card">
-<h3>Amazon Price Tracker</h3>
-<p>Amazon価格を自動チェック</p>
-<a class="button" href="#">Chromeストア</a>
-</div>
-
-<div class="card">
+<img src="https://www.google.com/chrome/static/images/chrome-logo.svg">
 <h3>Dark Reader</h3>
 <p>すべてのサイトをダークモードに</p>
 <a class="button" href="#">Chromeストア</a>
+</div>
+
+<div class="card">
+<img src="https://www.google.com/chrome/static/images/chrome-logo.svg">
+<h3>Amazon Price Tracker</h3>
+<p>Amazonの価格をチェック</p>
+<a class="button" href="#">Chromeストア</a>
+</div>
+
+<!-- 拡張ここまで -->
+
 </div>
 
 </div>
